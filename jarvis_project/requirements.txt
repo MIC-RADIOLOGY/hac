@@ -1,0 +1,6 @@
+pyttsx3
+SpeechRecognition
+PyQt5
+openai
+wikipedia
+pyaudio
